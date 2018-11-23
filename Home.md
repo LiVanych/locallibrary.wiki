@@ -1,5 +1,5 @@
 # Django Web Framework (Python)
-original site of this tutorial: https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django
+Original site of this tutorial: https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django
 
 ## Part 1: Creating a skeleton website
 This article shows how you can create a "skeleton" website project as a basis, which you can then go on to populate with site-specific settings, urls, models, views, and templates.
@@ -34,5 +34,4 @@ Now you've created (and tested) an awesome LocalLibrary website, you're going to
 ## Part 11: Django web application security
 Protecting user data is an essential part of any website design. We previously explained some of the more common security threats in the article Web security — this article provides a practical demonstration of how Django's in-built protections handle such threats.
 
-### Note:
-This tutorial version was created for using personally and it is more shorter than [original](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django).
+**Note:** This tutorial version was created for using personally and it is more shorter than [original](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django).
